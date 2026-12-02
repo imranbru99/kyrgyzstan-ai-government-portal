@@ -1,0 +1,566 @@
+{
+  "name": "Kyrgyzstan",
+  "slug": "kyrgyzstan",
+  "iso2": "KG",
+  "accent": "#E8112D",
+  "capital": "Bishkek",
+  "officialName": "Kyrgyz Republic",
+  "tagline": "Bishkek cabinet desks for the MHI fund, Tunduk, and schools",
+  "population": "≈7 million",
+  "departmentsOnline": 8,
+  "languages": [
+    "Kyrgyz",
+    "Russian"
+  ],
+  "heroVariant": "minimal",
+  "valueProps": [
+    "Mandatory health insurance steps written for the Ministry of Health",
+    "Tunduk digital access pointed at Digital Development",
+    "Region and ayil aimak routing for Bishkek, Osh, and Issyk-Kul"
+  ],
+  "priorityServices": [
+    "health",
+    "education-science",
+    "labour-social-security",
+    "internal-affairs",
+    "digital-development",
+    "finance"
+  ],
+  "nationalFocus": "Putting mandatory health insurance, Tunduk identity, and school files on the Bishkek ministry that holds them.",
+  "geo": {
+    "levels": [
+      "Region",
+      "District",
+      "Ayil aimak"
+    ],
+    "regions": [
+      {
+        "name": "Bishkek",
+        "districts": [
+          {
+            "name": "Leninsky",
+            "areas": [
+              "Asanbai",
+              "Tunguch",
+              "Alamedin"
+            ]
+          },
+          {
+            "name": "Pervomaisky",
+            "areas": [
+              "Pervomaisky",
+              "Dostuk",
+              "Vostok"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Chuy",
+        "districts": [
+          {
+            "name": "Alamudun",
+            "areas": [
+              "Lebedinovka",
+              "Vostok",
+              "Mramornoe"
+            ]
+          },
+          {
+            "name": "Sokuluk",
+            "areas": [
+              "Sokuluk",
+              "Gavrilovka",
+              "Shopokov"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Osh",
+        "districts": [
+          {
+            "name": "Osh City",
+            "areas": [
+              "Sulaiman-Too",
+              "Amir-Temur",
+              "Tuleyken"
+            ]
+          },
+          {
+            "name": "Kara-Suu",
+            "areas": [
+              "Kara-Suu",
+              "Kashgar-Kyshtak",
+              "Nariman"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Issyk-Kul",
+        "districts": [
+          {
+            "name": "Karakol",
+            "areas": [
+              "Karakol",
+              "Przhevalsk",
+              "Microdistrict"
+            ]
+          },
+          {
+            "name": "Balykchy",
+            "areas": [
+              "Balykchy",
+              "Port",
+              "City Center"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Jalal-Abad",
+        "districts": [
+          {
+            "name": "Jalal-Abad City",
+            "areas": [
+              "Kurmanbek",
+              "Dostuk",
+              "Sputnik"
+            ]
+          },
+          {
+            "name": "Toktogul",
+            "areas": [
+              "Toktogul",
+              "Torkent",
+              "Kara-Köl"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Batken",
+        "districts": [
+          {
+            "name": "Batken",
+            "areas": [
+              "Batken",
+              "Bazar-Bashy",
+              "Kyzyl-Bel"
+            ]
+          },
+          {
+            "name": "Kyzyl-Kiya",
+            "areas": [
+              "Kyzyl-Kiya",
+              "Karavan",
+              "Sulukta"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Presidential republic. The president heads the state, and the Cabinet of Ministers administers the ministries under that executive system.",
+  "executive": "President Sadyr Japarov is listed as head of state and head of government on the current heads list retrieved 2 December 2026. The Cabinet of Ministers in Bishkek still administers the sector ministries. No separate prime minister is named on that list.",
+  "repoDescription": "Kyrgyzstan citizen desk for President Japarov's Cabinet of Ministers, the Ministry of Health insurance fund, and the Tunduk digital layer.",
+  "sources": [
+    "https://www.gov.kg/",
+    "https://en.wikipedia.org/wiki/Cabinet_of_Ministers_of_Kyrgyzstan"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Health",
+      "icon": "Stethoscope",
+      "description": "The Ministry of Health runs public hospitals and the mandatory health insurance fund.",
+      "services": [
+        {
+          "name": "Mandatory health insurance policy",
+          "description": "Residents check the mandatory health insurance policy tied to their identity number Residents of Kyrgyzstan file this with Ministry of Health."
+        },
+        {
+          "name": "Family medicine center attachment",
+          "description": "A household attaches to a family medicine center Residents of Kyrgyzstan file this with Ministry of Health."
+        },
+        {
+          "name": "Hospital referral",
+          "description": "A family doctor issues a referral into a public hospital Residents of Kyrgyzstan file this with Ministry of Health."
+        }
+      ],
+      "commonIssues": [
+        "In Kyrgyzstan, which counter accepts Mandatory health insurance policy when the applicant lives outside the main city",
+        "A Family medicine center attachment file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Hospital referral after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Mandatory health insurance policy packet, matching the civil identity record.",
+        "Scan Family medicine center attachment supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Mandatory health insurance policy",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Residents check the mandatory health insurance policy tied to their identity number Residents of Kyrgyzstan file this with Ministry of Health."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Mandatory health insurance policy form must match the identity document Kyrgyzstan already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Mandatory health insurance policy at Ministry of Health and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education-science",
+      "name": "Ministry of Education and Science",
+      "icon": "GraduationCap",
+      "description": "Education and Science runs schools and the rules for higher education admissions.",
+      "services": [
+        {
+          "name": "School place",
+          "description": "Parents follow the school-place assignment in the district Residents of Kyrgyzstan file this with Ministry of Education and Science."
+        },
+        {
+          "name": "ORT admission",
+          "description": "Candidates follow the nationwide test used for university admission Residents of Kyrgyzstan file this with Ministry of Education and Science."
+        },
+        {
+          "name": "Diploma confirmation",
+          "description": "A graduate asks for confirmation of a diploma Residents of Kyrgyzstan file this with Ministry of Education and Science."
+        }
+      ],
+      "commonIssues": [
+        "In Kyrgyzstan, which counter accepts School place when the applicant lives outside the main city",
+        "A ORT admission file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Diploma confirmation after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the School place packet, matching the civil identity record.",
+        "Scan ORT admission supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "School place",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Parents follow the school-place assignment in the district Residents of Kyrgyzstan file this with Ministry of Education and Science."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the School place form must match the identity document Kyrgyzstan already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge School place at Ministry of Education and Science and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "labour-social-security",
+      "name": "Ministry of Labour, Social Security and Migration",
+      "icon": "HandHeart",
+      "description": "This ministry records pensions, social benefits, and much of the paperwork used by migrant workers.",
+      "services": [
+        {
+          "name": "Pension file",
+          "description": "A worker opens or checks a pension file Residents of Kyrgyzstan file this with Ministry of Labour, Social Security and Migration."
+        },
+        {
+          "name": "Social benefit claim",
+          "description": "A household claims a social benefit Residents of Kyrgyzstan file this with Ministry of Labour, Social Security and Migration."
+        },
+        {
+          "name": "Migrant record",
+          "description": "A citizen working abroad asks which record the migration side holds Residents of Kyrgyzstan file this with Ministry of Labour, Social Security and Migration."
+        }
+      ],
+      "commonIssues": [
+        "In Kyrgyzstan, which counter accepts Pension file when the applicant lives outside the main city",
+        "A Social benefit claim file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Migrant record after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Pension file packet, matching the civil identity record.",
+        "Scan Social benefit claim supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Pension file",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A worker opens or checks a pension file Residents of Kyrgyzstan file this with Ministry of Labour, Social Security and Migration."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Pension file form must match the identity document Kyrgyzstan already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Pension file at Ministry of Labour, Social Security and Migration and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "internal-affairs",
+      "name": "Ministry of Internal Affairs",
+      "icon": "Shield",
+      "description": "Internal Affairs issues the identity card and the address registration Residents of Kyrgyzstan use Ministry of Internal Affairs for this work.",
+      "services": [
+        {
+          "name": "Identity card",
+          "description": "Citizens apply for or replace the identity card Residents of Kyrgyzstan file this with Ministry of Internal Affairs."
+        },
+        {
+          "name": "Address registration",
+          "description": "A household registers an address Residents of Kyrgyzstan file this with Ministry of Internal Affairs."
+        },
+        {
+          "name": "Police clearance",
+          "description": "An applicant requests a police clearance certificate Residents of Kyrgyzstan file this with Ministry of Internal Affairs."
+        }
+      ],
+      "commonIssues": [
+        "In Kyrgyzstan, which counter accepts Identity card when the applicant lives outside the main city",
+        "A Address registration file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Police clearance after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Identity card packet, matching the civil identity record.",
+        "Scan Address registration supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Identity card",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Citizens apply for or replace the identity card Residents of Kyrgyzstan file this with Ministry of Internal Affairs."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Identity card form must match the identity document Kyrgyzstan already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Identity card at Ministry of Internal Affairs and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "digital-development",
+      "name": "Ministry of Digital Development",
+      "icon": "Radio",
+      "description": "Digital Development runs Tunduk, the layer through which ministries exchange data.",
+      "services": [
+        {
+          "name": "Tunduk access",
+          "description": "A resident activates the digital access used to pull government data Residents of Kyrgyzstan file this with Ministry of Digital Development."
+        },
+        {
+          "name": "Digital signature",
+          "description": "A user obtains the electronic signature Tunduk services expect Residents of Kyrgyzstan file this with Ministry of Digital Development."
+        },
+        {
+          "name": "Failed exchange report",
+          "description": "A resident reports a Tunduk exchange that did not return a document Residents of Kyrgyzstan file this with Ministry of Digital Development."
+        }
+      ],
+      "commonIssues": [
+        "In Kyrgyzstan, which counter accepts Tunduk access when the applicant lives outside the main city",
+        "A Digital signature file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Failed exchange report after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Tunduk access packet, matching the civil identity record.",
+        "Scan Digital signature supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Tunduk access",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A resident activates the digital access used to pull government data Residents of Kyrgyzstan file this with Ministry of Digital Development."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Tunduk access form must match the identity document Kyrgyzstan already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Tunduk access at Ministry of Digital Development and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance",
+      "icon": "Banknote",
+      "description": "The Ministry of Finance and the tax service collect taxes and publish the budget.",
+      "services": [
+        {
+          "name": "Tax cabinet",
+          "description": "A taxpayer opens the electronic tax cabinet Residents of Kyrgyzstan file this with Ministry of Finance."
+        },
+        {
+          "name": "Patent for a small trader",
+          "description": "A small trader buys the patent used instead of a full return Residents of Kyrgyzstan file this with Ministry of Finance."
+        },
+        {
+          "name": "Customs declaration",
+          "description": "An importer files a customs declaration Residents of Kyrgyzstan file this with Ministry of Finance."
+        }
+      ],
+      "commonIssues": [
+        "In Kyrgyzstan, which counter accepts Tax cabinet when the applicant lives outside the main city",
+        "A Patent for a small trader file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Customs declaration after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Tax cabinet packet, matching the civil identity record.",
+        "Scan Patent for a small trader supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Tax cabinet",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A taxpayer opens the electronic tax cabinet Residents of Kyrgyzstan file this with Ministry of Finance."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Tax cabinet form must match the identity document Kyrgyzstan already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Tax cabinet at Ministry of Finance and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture",
+      "name": "Ministry of Agriculture",
+      "icon": "Wheat",
+      "description": "The Ministry of Agriculture registers farms and veterinary movement Residents of Kyrgyzstan use Ministry of Agriculture for this work.",
+      "services": [
+        {
+          "name": "Farm register",
+          "description": "A farmer updates the farm register Residents of Kyrgyzstan file this with Ministry of Agriculture."
+        },
+        {
+          "name": "Veterinary certificate",
+          "description": "A herder obtains a veterinary certificate before moving stock Residents of Kyrgyzstan file this with Ministry of Agriculture."
+        },
+        {
+          "name": "Seed support query",
+          "description": "A grower asks which seed support is open this season Residents of Kyrgyzstan file this with Ministry of Agriculture."
+        }
+      ],
+      "commonIssues": [
+        "In Kyrgyzstan, which counter accepts Farm register when the applicant lives outside the main city",
+        "A Veterinary certificate file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Seed support query after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Farm register packet, matching the civil identity record.",
+        "Scan Veterinary certificate supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Farm register",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A farmer updates the farm register Residents of Kyrgyzstan file this with Ministry of Agriculture."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Farm register form must match the identity document Kyrgyzstan already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Farm register at Ministry of Agriculture and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "energy",
+      "name": "Ministry of Energy",
+      "icon": "Zap",
+      "description": "The Ministry of Energy sets policy for the power companies that bill households.",
+      "services": [
+        {
+          "name": "New electricity connection",
+          "description": "A household applies for a connection Residents of Kyrgyzstan file this with Ministry of Energy."
+        },
+        {
+          "name": "Tariff notice",
+          "description": "A subscriber checks the current residential tariff notice Residents of Kyrgyzstan file this with Ministry of Energy."
+        },
+        {
+          "name": "Outage complaint",
+          "description": "A district reports an outage to the distribution company Residents of Kyrgyzstan file this with Ministry of Energy."
+        }
+      ],
+      "commonIssues": [
+        "In Kyrgyzstan, which counter accepts New electricity connection when the applicant lives outside the main city",
+        "A Tariff notice file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Outage complaint after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the New electricity connection packet, matching the civil identity record.",
+        "Scan Tariff notice supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "New electricity connection",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A household applies for a connection Residents of Kyrgyzstan file this with Ministry of Energy."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the New electricity connection form must match the identity document Kyrgyzstan already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge New electricity connection at Ministry of Energy and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
